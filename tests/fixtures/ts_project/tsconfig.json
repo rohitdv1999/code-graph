@@ -1,0 +1,7 @@
+{
+  // path aliases are resolved against baseUrl
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": { "@lib/*": ["src/lib/*"] },
+  }
+}
